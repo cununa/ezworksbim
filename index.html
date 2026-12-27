@@ -772,7 +772,7 @@ footer b{color:#e7ecf1;font-size:16px}
 <label class="full" data-for="project talent">공종<select name="trade"><option value="" selected disabled>선택</option><option>전기</option><option>제어 · 계장</option><option>소방전기</option><option>소방기계</option><option>HVAC · 덕트</option><option>배관</option><option>건축 · 구조</option><option>복수 공종</option></select></label>
 <label class="full">내용<textarea name="msg" placeholder="업무 범위, 인원, 기간 등을 적어 주세요."></textarea></label>
 </div>
-<label class="agree"><input type="checkbox" name="agree" required> <span>문의 회신·채용 검토를 위해 이름, 연락처, 회사명, 경력, 희망 근무지, 문의 내용, 메일 첨부 이력서를 수집하며 수집 목적 달성 후 지체 없이 파기합니다(법령상 보존 기간이 있으면 그 기간 보관). 동의를 거부할 수 있으나 이 경우 회신이 어렵습니다. <a href="privacy_TH.html" style="color:#6f9bff">자세히</a></span></label>
+<label class="agree"><input type="checkbox" name="agree" required> <span>문의 회신·채용 검토를 위해 이름, 연락처, 회사명, 경력, 희망 근무지, 문의 내용, 메일 첨부 이력서를 수집하며 수집 목적 달성 후 지체 없이 파기합니다(법령상 보존 기간이 있으면 그 기간 보관). 동의를 거부할 수 있으나 이 경우 회신이 어렵습니다. <a href="privacy.html" style="color:#6f9bff">자세히</a></span></label>
 <p class="ferr" id="ferr" role="alert"></p>
 <button class="btn btn-p" type="submit">메일로 보내기</button>
 <p class="fnote">버튼을 누르면 입력 내용이 담긴 메일 작성 창이 열립니다. 이력서는 메일에 첨부해 주세요.</p>
@@ -782,7 +782,7 @@ footer b{color:#e7ecf1;font-size:16px}
 </main>
 
 <footer><div class="in">
-<div><b>EZWORKS BIM</b><p style="margin-top:8px">주식회사 이지웍스뉴미디어 · 대표 차성식 · 사업자등록번호 107-81-74156<br>경기도 고양시 일산동구 하늘마을로 170, 에이동 4층 402호(중산동, 대방 트리플라온 비즈니스 타워) · <a href="privacy_TH.html" style="color:#a9b4c4">개인정보처리방침</a></p></div>
+<div><b>EZWORKS BIM</b><p style="margin-top:8px">주식회사 이지웍스뉴미디어 · 대표 차성식 · 사업자등록번호 107-81-74156<br>경기도 고양시 일산동구 하늘마을로 170, 에이동 4층 402호(중산동, 대방 트리플라온 비즈니스 타워) · <a href="privacy.html" style="color:#a9b4c4">개인정보처리방침</a></p></div>
 <div style="text-align:right"><p>대표 관리자 장하루 · <a href="tel:01021904952" style="color:#a9b4c4">010-2190-4952</a> · <a href="mailto:bim@ezworks81.com" style="color:#a9b4c4">bim@ezworks81.com</a></p><p style="margin-top:8px">© 2026 EZWORKS BIM</p></div>
 </div></footer>
 
@@ -874,7 +874,7 @@ stats(SAMPLE.stats);renderT();renderP();renderB();
 $('qreq').addEventListener('submit',e=>{e.preventDefault();const f=e.target;toContact('project','빠른 인력 요청 — 지역: '+f.r.value+' / 공종: '+f.t.value+' / 인원: '+f.n.value+'명 / 투입: '+f.w.value)});
 document.querySelectorAll('a[data-board]').forEach(a=>a.addEventListener('click',()=>{const f=$('bform');f.cat.value=a.dataset.board;fB=a.dataset.board;renderB();setTimeout(()=>f.tx.focus(),400)}));
 let canWrite=false,db=null;
-const bmsg=$('bmsg');bmsg.textContent='이 시험 페이지에서는 질문 등록이 담당자 계정에만 열려 있습니다. 질문은 아래 문의 폼으로 보내 주시면 답변과 함께 보드에 게시합니다.';
+const bmsg=$('bmsg');bmsg.textContent='질문 등록을 누르면 내용이 아래 문의 폼으로 옮겨집니다. 메일로 보내 주시면 담당자가 확인한 뒤 답변과 함께 이 보드에 게시합니다.';
 $('bform').addEventListener('submit',async e=>{
  e.preventDefault();const f=e.target;
  if(!f.tx.value.trim()){bmsg.textContent='질문 내용을 입력해 주세요.';f.tx.focus();return}
@@ -903,6 +903,6 @@ $('bform').addEventListener('submit',async e=>{
 })();
 }
 </script>
-<script src="assets/js/bim3d_TH.js" defer></script>
+<script src="assets/js/bim3d.js" defer></script>
 </body>
 </html>
